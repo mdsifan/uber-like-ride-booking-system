@@ -1,0 +1,25 @@
+# Java
+*.class
+*.jar
+*.war
+target/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Logs
+*.log
+logs/
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Local configuration
+application-local.properties
+
+# OS
+.DS_Store
+Thumbs.db
