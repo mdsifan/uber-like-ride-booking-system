@@ -1,18 +1,12 @@
-&#x20;**Uber Like Ride Booking System**
-
-
+Uber Like Ride Booking System
 
 A backend project inspired by Uber, built using Java and Spring Boot.
 
-
-
-The goal is to build a ride-booking system where riders can request rides and find nearby drivers. I'm using this project to learn microservices, Kafka, Redis and backend system design.
+The goal was to build a ride-booking system where riders can request rides and find nearby drivers. I'm using this project to learn microservices, Kafka, Redis and backend system design.
 
 
 
 **Tech Stack**
-
-
 
 \- Java 21
 
@@ -96,9 +90,7 @@ The goal is to build a ride-booking system where riders can request rides and fi
 
 Start the required infrastructure:
 
-
-
-docker compose up -d
+**docker compose up -d**
 
 
 
@@ -108,13 +100,13 @@ Run each Spring Boot service from IntelliJ.
 
 
 
-&#x20;Service ->  Port 
+Service ->  Port 
 
-&#x20;Location Service -> 8082
+Location Service -> 8082
 
-&#x20;Ride Service -> 8083
+Ride Service -> 8083
 
-&#x20;Matching Service -> 8084
+Matching Service -> 8084
 
 
 
